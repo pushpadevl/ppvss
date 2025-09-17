@@ -2,9 +2,21 @@
 name = "ppvss"
 version = "0.0.1-alpha"
 edition = "2024"
+authors = ["Pushpendra Pal pushpadevl@outlook.com"]
+description = "An implmentation of Pre-constructed Publicly Verifiable Secret Sharing"
+license = "Apache-2.0"
+repository = "https://github.com/pushpadevl/ppvss"
+keywords = ["cryptography", "secretsharing", "verifiable","threshold"]
+categories = ["cryptography", "algorithms", "mathematics"]
+documentation = "https://docs.rs/ppvss"
+readme = "README.md"
+
 
 [dependencies]
 age = "0.11.1"
 num-bigint = "0.4.6"
 secretsharing_shamir = "0.1.7"
 serde = { version = "1.0.219", features = ["derive"] }
+
+[lib]
+path = "src/lib.rs"
